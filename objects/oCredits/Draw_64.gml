@@ -60,7 +60,7 @@ draw_text(center,_creditsY,"You finished CATBLADE in:")
 _creditsY += 80;
 
 draw_set_font(fontPickup);
-draw_text(center,_creditsY,string(floor(global.gameTime/3600))+"h" +string(floor(global.gameTime/60))+"m" + string(floor(global.gameTime)%60)+"s");
+draw_text(center,_creditsY,string(floor(global.gameTime/3600))+"h" +string(floor(global.gameTime/60)%60)+"m" + string(floor(global.gameTime)%60)+"s");
 
 _creditsY += 150;
 
