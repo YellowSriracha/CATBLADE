@@ -18,3 +18,6 @@ with _this {
 
 image_index = 0;
 alarm[2] = global.slowmoActive ? 165 : 55
+if global.easyModeEnabled {
+	alarm[2] *= 1.4;
+}

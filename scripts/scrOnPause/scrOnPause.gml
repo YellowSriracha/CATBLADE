@@ -1,6 +1,10 @@
 function scrOnPause(){
+	global.pauseSystem.pauseEasyModeInstance.active = (true and !global.pauseDisabled);
 	global.paused = true;
-	oCat.pause();
+	if instance_exists(oCat) {
+		oCat.pause();
+	}
+	
 	var _num = instance_number(oEnemy);
 	for (var i = 0; i < instance_number(oEnemy); i++){
 		var _this = instance_find(oEnemy,i);
@@ -10,7 +14,11 @@ function scrOnPause(){
 
 function scrOnUnpause(){
 	global.paused = false;
-	oCat.unpause();
+	global.pauseSystem.pauseEasyModeInstance.active = false;
+	if instance_exists(oCat) {
+		oCat.unpause();
+	}
+	
 	var _num = instance_number(oEnemy);
 	for (var i = 0; i < instance_number(oEnemy); i++){
 		var _this = instance_find(oEnemy,i);

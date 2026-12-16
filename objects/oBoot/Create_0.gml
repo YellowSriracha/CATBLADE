@@ -22,7 +22,7 @@ else
     global.htmlMode = 1;
 }
 
-
+global.easyModeEnabled = bootEasyMode;
 
 //SET WINDOW AND
 

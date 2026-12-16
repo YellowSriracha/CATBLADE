@@ -8,6 +8,8 @@ global.options = {
 	filterIndex: 0
 }
 
+pauseEasyModeInstance = instance_create_layer(0,0,layer,oPauseEasyMode);
+
 boxColor = c_black;
 textColor = #d14d19;
 textBoxWidth = 1000;
