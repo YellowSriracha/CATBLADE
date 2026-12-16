@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sEnemyEyeballHolderPieces",
   "bboxMode":2,
   "bbox_bottom":14,
@@ -12,10 +12,10 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"af6f81e7-db2a-42e6-8d75-ac12fb9f2f92","name":"af6f81e7-db2a-42e6-8d75-ac12fb9f2f92","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"1feafe08-5ce2-499f-904d-f3dbf995dc70","name":"1feafe08-5ce2-499f-904d-f3dbf995dc70","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"16541e1d-2313-4954-bdef-d96406e4e7ee","name":"16541e1d-2313-4954-bdef-d96406e4e7ee","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"355a1ebf-7071-44f7-b0d7-3e768c193a50","name":"355a1ebf-7071-44f7-b0d7-3e768c193a50","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"af6f81e7-db2a-42e6-8d75-ac12fb9f2f92","name":"af6f81e7-db2a-42e6-8d75-ac12fb9f2f92","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1feafe08-5ce2-499f-904d-f3dbf995dc70","name":"1feafe08-5ce2-499f-904d-f3dbf995dc70","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"16541e1d-2313-4954-bdef-d96406e4e7ee","name":"16541e1d-2313-4954-bdef-d96406e4e7ee","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"355a1ebf-7071-44f7-b0d7-3e768c193a50","name":"355a1ebf-7071-44f7-b0d7-3e768c193a50","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -73,18 +73,10 @@
     "timeUnits":1,
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"af6f81e7-db2a-42e6-8d75-ac12fb9f2f92","path":"sprites/sEnemyEyeballHolderPieces/sEnemyEyeballHolderPieces.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"7a418f20-db50-472d-825a-c0985b5dc3a9","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1feafe08-5ce2-499f-904d-f3dbf995dc70","path":"sprites/sEnemyEyeballHolderPieces/sEnemyEyeballHolderPieces.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"322813c7-25d9-4a57-8772-90495e2c575f","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"16541e1d-2313-4954-bdef-d96406e4e7ee","path":"sprites/sEnemyEyeballHolderPieces/sEnemyEyeballHolderPieces.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"4615955c-5170-40a2-82e0-d4cfe4fad965","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"355a1ebf-7071-44f7-b0d7-3e768c193a50","path":"sprites/sEnemyEyeballHolderPieces/sEnemyEyeballHolderPieces.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"fe8decdc-dc9b-45ca-8135-0f76fc7f6025","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"af6f81e7-db2a-42e6-8d75-ac12fb9f2f92","path":"sprites/sEnemyEyeballHolderPieces/sEnemyEyeballHolderPieces.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"7a418f20-db50-472d-825a-c0985b5dc3a9","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"1feafe08-5ce2-499f-904d-f3dbf995dc70","path":"sprites/sEnemyEyeballHolderPieces/sEnemyEyeballHolderPieces.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"322813c7-25d9-4a57-8772-90495e2c575f","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"16541e1d-2313-4954-bdef-d96406e4e7ee","path":"sprites/sEnemyEyeballHolderPieces/sEnemyEyeballHolderPieces.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"4615955c-5170-40a2-82e0-d4cfe4fad965","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"355a1ebf-7071-44f7-b0d7-3e768c193a50","path":"sprites/sEnemyEyeballHolderPieces/sEnemyEyeballHolderPieces.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"fe8decdc-dc9b-45ca-8135-0f76fc7f6025","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

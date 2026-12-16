@@ -86,4 +86,6 @@ if _creditsY < -300{
 }
 draw_set_halign(fa_left);
 draw_set_font(-1);
+
+
 scrollY -= 1.5;

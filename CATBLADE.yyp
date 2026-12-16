@@ -2,7 +2,7 @@
   "$GMProject":"v1",
   "%Name":"CATBLADE",
   "AudioGroups":[
-    {"$GMAudioGroup":"","%Name":"audiogroup_default","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
   "configs":{
     "children":[],
@@ -48,12 +48,14 @@
     {"$GMFolder":"","%Name":"Red","folderPath":"folders/Tile Sets/Red.yy","name":"Red","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Timelines","folderPath":"folders/Timelines.yy","name":"Timelines","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
-  "ForcedPrefabProjectReferences":[],
+  "ForcedPrefabProjectReferences":[
+    {"link":"io.gamemaker.gm_filter_screenshake-1.0.0","name":"io.gamemaker.gm_filter_screenshake-1.0.0","path":"io.gamemaker.gm_filter_screenshake-1.0.0.yyp",},
+  ],
   "IncludedFiles":[],
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.13.1.193",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"CATBLADE",
   "resources":[
@@ -347,6 +349,7 @@
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"rmBoot","path":"rooms/rmBoot/rmBoot.yy",},},
+    {"roomId":{"name":"RoomCredits","path":"rooms/RoomCredits/RoomCredits.yy",},},
     {"roomId":{"name":"rmMainMenu","path":"rooms/rmMainMenu/rmMainMenu.yy",},},
     {"roomId":{"name":"rmPassword","path":"rooms/rmPassword/rmPassword.yy",},},
     {"roomId":{"name":"RoomPurpleRight4","path":"rooms/RoomPurpleRight4/RoomPurpleRight4.yy",},},
@@ -359,7 +362,6 @@
     {"roomId":{"name":"RoomPurpleDoubleSlash","path":"rooms/RoomPurpleDoubleSlash/RoomPurpleDoubleSlash.yy",},},
     {"roomId":{"name":"Room3","path":"rooms/Room3/Room3.yy",},},
     {"roomId":{"name":"RoomPurpleSlowChallenge1","path":"rooms/RoomPurpleSlowChallenge1/RoomPurpleSlowChallenge1.yy",},},
-    {"roomId":{"name":"RoomCredits","path":"rooms/RoomCredits/RoomCredits.yy",},},
     {"roomId":{"name":"RoomFinalBoss","path":"rooms/RoomFinalBoss/RoomFinalBoss.yy",},},
     {"roomId":{"name":"RoomBlueFinalDoor","path":"rooms/RoomBlueFinalDoor/RoomBlueFinalDoor.yy",},},
     {"roomId":{"name":"RoomBlueRight","path":"rooms/RoomBlueRight/RoomBlueRight.yy",},},
@@ -397,9 +399,9 @@
     {"roomId":{"name":"RoomSlowMoGateBottom","path":"rooms/RoomSlowMoGateBottom/RoomSlowMoGateBottom.yy",},},
     {"roomId":{"name":"RoomTransitionRedPurple2","path":"rooms/RoomTransitionRedPurple2/RoomTransitionRedPurple2.yy",},},
     {"roomId":{"name":"RoomCatbladeNeck4","path":"rooms/RoomCatbladeNeck4/RoomCatbladeNeck4.yy",},},
-    {"roomId":{"name":"RoomCatbladeNeck2","path":"rooms/RoomCatbladeNeck2/RoomCatbladeNeck2.yy",},},
     {"roomId":{"name":"RoomCatbladeNeck3","path":"rooms/RoomCatbladeNeck3/RoomCatbladeNeck3.yy",},},
     {"roomId":{"name":"rmClickToStart","path":"rooms/rmClickToStart/rmClickToStart.yy",},},
+    {"roomId":{"name":"RoomCatbladeNeck2","path":"rooms/RoomCatbladeNeck2/RoomCatbladeNeck2.yy",},},
     {"roomId":{"name":"RoomChallenge2","path":"rooms/RoomChallenge2/RoomChallenge2.yy",},},
     {"roomId":{"name":"RoomChallenge","path":"rooms/RoomChallenge/RoomChallenge.yy",},},
     {"roomId":{"name":"Room4","path":"rooms/Room4/Room4.yy",},},
