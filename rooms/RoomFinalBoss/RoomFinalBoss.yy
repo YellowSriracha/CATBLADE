@@ -56,6 +56,7 @@
     {"name":"inst_1398F46C","path":"rooms/RoomFinalBoss/RoomFinalBoss.yy",},
     {"name":"inst_4282EC26","path":"rooms/RoomFinalBoss/RoomFinalBoss.yy",},
     {"name":"inst_1EEBF56B","path":"rooms/RoomFinalBoss/RoomFinalBoss.yy",},
+    {"name":"inst_F93CD99","path":"rooms/RoomFinalBoss/RoomFinalBoss.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -117,6 +118,7 @@
         {"$GMRInstance":"v4","%Name":"inst_6846A312","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6846A312","objectId":{"name":"oRespawnPointBossFight","path":"objects/oRespawnPointBossFight/oRespawnPointBossFight.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":437.0,"y":313.0,},
         {"$GMRInstance":"v4","%Name":"inst_3A7C0A00","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3A7C0A00","objectId":{"name":"oRespawnPointBossFight","path":"objects/oRespawnPointBossFight/oRespawnPointBossFight.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":541.0,"y":313.0,},
         {"$GMRInstance":"v4","%Name":"inst_4282EC26","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4282EC26","objectId":{"name":"oFadeInFromBlack","path":"objects/oFadeInFromBlack/oFadeInFromBlack.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":359.0,"y":225.0,},
+        {"$GMRInstance":"v4","%Name":"inst_F93CD99","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_F93CD99","objectId":{"name":"oEasyModeDeleteLayerAdjacent","path":"objects/oEasyModeDeleteLayerAdjacent/oEasyModeDeleteLayerAdjacent.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":67.75,"scaleY":1.0,"x":322.0,"y":20.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"CollisionMap","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"CollisionMap","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":23,"SerialiseWidth":40,"TileCompressedData":[
           2,47,4,-36,28,4,8,47,47,24,-36,-2147483648,4,16,47,47,24,-36,-2147483648,4,16,47,47,24,-36,-2147483648,

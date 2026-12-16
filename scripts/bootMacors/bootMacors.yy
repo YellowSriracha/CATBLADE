@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"bootMacors",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"bootMacors",
+  "parent":{
+    "name":"Fonts",
+    "path":"folders/Fonts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

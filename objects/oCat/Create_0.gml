@@ -268,10 +268,11 @@ function snapToGround(){
 }
 
 function snapToWall(_dir = dir){
+	var _startX = 0
 	if _dir == 1{
-		var _startX = floor(x);
+		_startX = floor(x);
 	} else if _dir == -1{
-		var _startX = ceil(x);
+		_startX = ceil(x);
 	}
 	
 	for (var i = 0; i<tilewidth;i++){
