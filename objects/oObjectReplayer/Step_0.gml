@@ -1,6 +1,6 @@
 visible = global.easyModeEnabled;
 
-if visible {
+if visible and !global.paused{
 	delayFrames = delayFrames > 0 ? delayFrames - 1 : 0;
 	frameCurrent = delayFrames > 0 ? frameCurrent: frameCurrent + 1;
 }

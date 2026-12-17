@@ -1,5 +1,5 @@
 function scrOnPause(){
-	global.pauseSystem.pauseEasyModeInstance.active = (true and !global.pauseDisabled);
+	global.pauseSystem.pauseEasyModeInstance.active = (true and !global.pauseDisabled and bootPauseShowInventory);
 	global.paused = true;
 	if instance_exists(oCat) {
 		oCat.pause();

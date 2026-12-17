@@ -2,7 +2,7 @@
 
 draw_set_color(boxColor);
 
-if global.paused and !global.pauseDisabled{
+if global.paused and !global.pauseDisabled and bootPauseShowInventory{
 	var _lside = (display_get_gui_width()-textBoxWidth)/2
 	var _tside = (display_get_gui_height()-textBoxHeight)/2
 	draw_rectangle(_lside, _tside, _lside + textBoxWidth, _tside + textBoxHeight,0 );

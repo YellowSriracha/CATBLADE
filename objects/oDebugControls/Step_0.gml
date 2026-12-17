@@ -1,8 +1,6 @@
 if developerMode{
 	if keyboard_check_pressed(ord("R")){
-		global.mapController.lookup = true;
-		room_goto(rmMainMenu);
-		global.unlockSystem.resetUnlocks();
+		scrRestartGame();
 	}
 
 	if keyboard_check_pressed(ord("U")){

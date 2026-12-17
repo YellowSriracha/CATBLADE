@@ -1,1 +1,3 @@
-scrPhysicsMove();
+if !global.paused{
+	scrPhysicsMove();
+}

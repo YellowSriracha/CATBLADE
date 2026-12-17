@@ -199,6 +199,7 @@
     {"id":{"name":"scrPasswordAlt","path":"scripts/scrPasswordAlt/scrPasswordAlt.yy",},},
     {"id":{"name":"scrPhysicsMove","path":"scripts/scrPhysicsMove/scrPhysicsMove.yy",},},
     {"id":{"name":"scrPostFX","path":"scripts/scrPostFX/scrPostFX.yy",},},
+    {"id":{"name":"scrRestartGame","path":"scripts/scrRestartGame/scrRestartGame.yy",},},
     {"id":{"name":"scrRoomSearch","path":"scripts/scrRoomSearch/scrRoomSearch.yy",},},
     {"id":{"name":"scrSaveDataPasswordCreation","path":"scripts/scrSaveDataPasswordCreation/scrSaveDataPasswordCreation.yy",},},
     {"id":{"name":"scrSlowMo","path":"scripts/scrSlowMo/scrSlowMo.yy",},},

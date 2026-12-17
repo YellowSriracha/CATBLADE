@@ -82,7 +82,7 @@ if _creditsY < 300 and musicFading = false{
 }
 
 if _creditsY < -300{
-	room_goto(rmMainMenu);
+	scrRestartGame();
 }
 draw_set_halign(fa_left);
 draw_set_font(-1);

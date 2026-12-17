@@ -166,6 +166,7 @@
     {"name":"scrPasswordAlt","order":12,"path":"scripts/scrPasswordAlt/scrPasswordAlt.yy",},
     {"name":"scrPhysicsMove","order":10,"path":"scripts/scrPhysicsMove/scrPhysicsMove.yy",},
     {"name":"scrPostFX","order":10,"path":"scripts/scrPostFX/scrPostFX.yy",},
+    {"name":"scrRestartGame","order":14,"path":"scripts/scrRestartGame/scrRestartGame.yy",},
     {"name":"scrRoomSearch","order":5,"path":"scripts/scrRoomSearch/scrRoomSearch.yy",},
     {"name":"scrSaveDataPasswordCreation","order":11,"path":"scripts/scrSaveDataPasswordCreation/scrSaveDataPasswordCreation.yy",},
     {"name":"scrSlowMo","order":4,"path":"scripts/scrSlowMo/scrSlowMo.yy",},
